@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Coisas que gosto</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:#FFFFC5;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color:#77CBDA;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }
+
+        img {
+            width: 200px;
+            border-radius: 8px;
+        }
+
+        a {
+            color: #1f4e79;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        button {
+            background-color: #77CBDA
+            color: yellow;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #77CBDA;
+        }
+
+        footer {
+            background-color: #77CBDA;
+            color:white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>Coisas que gosto</h1>
+    <p>Exemplo de hobbies</p>
+</header>
+
+<main>
+
+    <div class="card">
+        <h2>Sobre a minha pessoa</h2>
+        <p>Meu nome é Tayssa, tenho 17 anos e goto de tudo relacionado a arte</P>
+        
+    </div>
+
+    <div class="card">
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Estrutura de páginas web</li>
+            <li>Criação de sites</li>
+            <li>Uso de imagens e links</li>
+            <li>Estilização com CSS</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Imagem de exemplo</h2>
+        <img src="https://thumbs.dreamstime.com/b/cora%C3%A7%C3%A3o-do-gelo-do-fogo-50119443.jpg">
+    </div>
+
+    <div class="card">
+        <h2>Link de exemplo</h2>
+        <p>
+            <a href="https://www.youtube.com/" target="_blank">
+                Abrir o Youtube
+            </a>
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Interação</h2>
+        <button onclick="mostrarMensagem()">Clique aqui</button>
+        <p id="mensagem"></p>
+    </div>
+
+</main>
+
+<footer>
+    Página criada no Laboratório Web
+</footer>
+
+<script>
+    function mostrarMensagem() {
+        document.getElementById("mensagem").innerHTML =
+        "Parabéns! Você executou um comando usando JavaScript.";
+    }
+</script>
